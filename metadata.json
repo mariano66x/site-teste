@@ -1,0 +1,6 @@
+{
+  "name": "AcessaIA",
+  "description": "Hub Inteligente de Acessibilidade para triagem, análise e consultoria técnica de demandas de acessibilidade organizacional.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
